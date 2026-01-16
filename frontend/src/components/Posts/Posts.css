@@ -1,0 +1,131 @@
+.posts-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+    /* background-color: #f5f5f5; */
+    /* background-color: red; */
+   justify-content: center;
+   /* align-items: center; */
+  }
+  
+  .post-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 15px;
+  }
+  
+
+  
+  .post-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+.posts-container .profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .post-user-details {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .post-user-name {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .post-time {
+    margin: 0;
+    font-size: 12px;
+    color: #888;
+  }
+  
+  .post-desc {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .post-image {
+    width: 90%;
+    height: auto;
+    max-height:400px;
+    border-radius: 10px;
+    margin: 10px 0;
+  }
+  
+  .post-actions {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #eaeaea;
+    padding-top: 10px;
+  }
+  
+  .action-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s ease;
+  }
+  
+  .action-item:hover {
+    color: #1877F2;
+  }
+  .post-stats {
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 12px;
+    color: #555;
+  }
+  .comments-count{
+    cursor: pointer;
+  }
+
+  
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .post-card {
+      padding: 10px;
+    }
+    .post-user-name {
+      font-size: 14px;
+    }
+    .post-desc {
+      font-size: 12px;
+    }
+    .action-item {
+      font-size: 12px;
+    }
+
+  }
+  @media (max-width: 768px){
+
+
+    .posts-container {
+      padding: 20px 20px;
+      justify-content: center;
+    }
+    .post-card {
+     width:90%;
+    }
+    .posts-container{
+      width:100%;
+    }
+  }
+  

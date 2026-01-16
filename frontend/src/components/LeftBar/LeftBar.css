@@ -1,0 +1,82 @@
+/* Leftbar container custom scrollbar */
+.leftbar {
+    overflow-y: auto; /* Ensure scrolling is enabled */
+    height: 100vh; /* Example height to allow scrolling */
+}
+
+
+
+
+.leftbar::-webkit-scrollbar-track {
+    background-color: #e0e0e0; 
+    border-radius: 10px; 
+}
+
+.leftbar::-webkit-scrollbar-thumb {
+    background-color: #888; /* Gray thumb */
+    border-radius: 10px; /* Rounded edges for thumb */
+    border: 3px solid #e0e0e0; /* Space between thumb and track */
+}
+
+.leftbar::-webkit-scrollbar-thumb:hover {
+    background-color: #555; /* Darker gray on hover */
+}
+
+.leftbar {
+   flex:3;
+    height: 100vh;
+    background-color: #f0f2f5;
+    padding: 10px;
+    /* box-shadow: 1px 0 4px rgba(0, 0, 0, 0.1); */
+    font-family: Arial, sans-serif;
+    position: sticky;
+    top:10px;
+    overflow: scroll;
+    /* height:calc(100vh - 50px); */
+    overflow: hidden;
+  }
+  .leftbar::-webkit-scrollbar {
+    width: 14px; /* Width of the scrollbar */
+    display: none;
+}
+ 
+  
+  /* Menu Items */
+  .leftbar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .leftbar-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .leftbar-item:hover {
+    background-color: #e4e6eb;
+  }
+  
+  .leftbar .icon {
+    color: #1877f2;
+    font-size: 24px !important;
+  }
+  
+  .leftbar-item span {
+    font-size: 16px;
+    font-weight: 500;
+    color: #050505;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .leftbar {
+      display: none;
+    }
+
+  }
+  

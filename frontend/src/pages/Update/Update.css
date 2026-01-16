@@ -1,0 +1,108 @@
+.update-container {
+  margin-top:30px;
+  position: fixed;        /* Use absolute positioning */
+  top: 50%;                  /* Position it halfway down the page */
+  left: 50%;                 /* Position it halfway across the page */
+  transform: translate(-50%, -50%); /* Offset by half of its width and height to truly center it */
+  max-width: 500px;          /* Maximum width */
+  width: 100%;               /* Make it responsive */
+  padding: 15px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  /* background-color: red; */
+  z-index: 999;              /* Ensure it's above other content */
+}
+.close{
+  position: relative;
+}
+  .update-container h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .update-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .update-container label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #555;
+  }
+  
+  .update-container input,
+  .update-container select,
+  .update-container textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f8f8f8;
+    transition: border-color 0.3s;
+  }
+  
+  .update-container input:focus,
+  .update-container select:focus,
+  .update-container textarea:focus {
+    border-color: #4c90b4;
+    outline: none;
+  }
+  
+  .update-container button {
+    padding: 12px;
+    background-color: #4c90b4;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .update-container button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+  }
+  
+  .update-container button:hover:not(:disabled) {
+    background-color: #357a96;
+  }
+  
+  .update-container textarea {
+    height: 100px;
+    resize: vertical;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .update-container {
+      padding: 15px;
+    }
+  
+    .update-container h3 {
+      font-size: 20px;
+    }
+  
+    .update-container form {
+      gap: 10px;
+    }
+  
+    .update-container label {
+      font-size: 14px;
+    }
+  
+    .update-container input,
+    .update-container select,
+    .update-container textarea {
+      font-size: 14px;
+    }
+  
+    .update-container button {
+      font-size: 14px;
+    }
+  }
+  

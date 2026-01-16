@@ -1,0 +1,132 @@
+
+/* Profile Page Container */
+ .profile-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    width:100%;
+    flex:6;
+  }
+  
+  /* Background Image Section */
+   .profile-background {
+    width: 100%;
+    height: 200px; /* Smaller height for the background */
+    position: relative;
+  }
+  
+  .background-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border:1px solid grey;
+  }
+  
+  /* Profile Info Section */
+  .profile .profile-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -50px; /* Pull the profile picture up to overlap the background */
+    z-index: 1;
+  }
+  
+  /* Profile Picture */
+  .profile-info .profile-pic-container {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+   
+    border: 4px solid white;
+    background-color: #fff;
+    background-color: #0652b4;
+    overflow: hidden;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* border-radius: 50%; */
+    
+  }
+  
+  /* User Info */
+  .user-info {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 15px;
+    width:100%;
+    
+  }
+  
+.profile-username {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1c1e21;
+  }
+.profile-user-id {
+    font-size: 16px;
+    color: #65676b;
+    margin-top: 5px;
+  }
+  
+ .profile-time,.profile-bio {
+    font-size: 14px;
+    color: #65676b;
+    margin-top: 5px;
+  }
+  
+  /* Follow Button */
+  .profile .follow-btn {
+    margin-top: 10px;
+    background-color: #1877F2; /* Facebook-like green follow button */
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    /* transition: background-color 0.3s; */
+  }
+  
+  .profile .follow-btn:hover {
+    background-color: #0652b4; /* Darker green on hover */
+  }
+  
+  /* For smaller screens */
+  @media (max-width: 768px) {
+    .profile .profile-background {
+      height: 150px;
+    }
+  
+     .profile-pic-container {
+      width: 100px;
+      height: 100px;
+    }
+  
+     .profile-username {
+      font-size: 20px;
+    }
+  
+    .profile-user-id {
+      font-size: 14px;
+    }
+  
+    .profile .follow-btn {
+      padding: 8px 18px;
+    }
+  }

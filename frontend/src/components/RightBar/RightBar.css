@@ -1,0 +1,133 @@
+/* RightBar Container */
+.rightbar {
+    flex:3;
+    padding: 10px;
+    /* box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); */
+    border-radius: 8px;
+    height: calc(100vh - 20px);
+    overflow-y: auto;
+    position: sticky;
+    top: 10px;
+    overflow: scroll;
+  }
+  .rightbar::-webkit-scrollbar{
+  display: none;
+  }
+  /* Section Styling */
+  .rightbar-section {
+    padding:20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+  }
+  
+  .section-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 10px;
+  }
+  
+  /* Friend Suggestions */
+  .suggestion {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .suggestion img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .friend-name {
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .add-btn {
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .add-btn:hover {
+    background-color: #145dbf;
+  }
+  
+  /* Latest Activities */
+  .activity-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .activity-list li {
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 14px;
+  }
+  
+  /* Online Friends */
+  .online-friend {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  
+  .online-friend img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+  }
+  
+  .online-status {
+    width: 12px;
+    height: 12px;
+    background-color: #34eb4f;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 40px;
+  }
+  
+  .online-friend p {
+    margin: 0;
+    font-weight: 500;
+    color: #333;
+  }
+  
+.load-more-btn {
+  background-color: #f1f1f1;
+  color: #0084ff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.load-more-btn:hover {
+  background-color: #e1e1e1;
+}
+
+.arrow {
+  margin-right: 5px;
+}
+  /* Responsive Design */
+  @media (max-width: 900px) {
+    .rightbar {
+      display: none;
+    }
+
+  }
+  

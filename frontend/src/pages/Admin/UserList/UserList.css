@@ -1,0 +1,91 @@
+/* Overall Container */
+.user-list-container {
+    padding: 10px;
+    max-width: 90%;
+    margin: 0 auto;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+  }
+  
+  .user-list-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #444;
+    font-weight: 500;
+  }
+  
+  /* Table Styling */
+  .user-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+    text-align: left;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .user-list-table th,
+  .user-list-table td {
+    padding: 12px 16px;
+  }
+  
+  .user-list-table th {
+    background-color: #f4f4f4;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .user-list-table tbody tr {
+    border-bottom: 1px solid #eee;
+  }
+  
+  .user-list-table tbody tr:nth-child(even) {
+    background-color: #fcfcfc;
+  }
+  
+  .user-list-table tbody tr:hover {
+    background-color: #f0f0f0;
+  }
+  
+  /* Profile Pictures */
+  .profile-pic {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Delete Button */
+  .delete-btn {
+    background-color: transparent;
+    border: none;
+    color: #f44336;
+    cursor: pointer;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .delete-btn:hover {
+    color: #d32f2f;
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+  }
+  
+  /* Loading & Error Messages */
+  .loading,
+  .error {
+    text-align: center;
+    font-size: 16px;
+    color: #888;
+    margin-top: 20px;
+  }
+  
